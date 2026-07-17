@@ -7,41 +7,41 @@
 ## Pages
 
 ### Home
-https://urban-shade-masters-44b04d41.zappy5.app
+https://example.com
 Discover custom motorized blinds for home that blend elegance with smart innovation. Transform your space with Urban Shade Masters&#39; premium window furnishings today.
 
 ### Solutions
-https://urban-shade-masters-44b04d41.zappy5.app/solutions
+https://example.com/solutions
 Explore zebra blinds installation near me, honeycomb blinds for energy efficiency, and commercial window blinds for offices and hotels. Design your ideal interior now.
 
 ### Projects
-https://urban-shade-masters-44b04d41.zappy5.app/projects
+https://example.com/projects
 Browse luxury wooden blinds for interior designers and custom motorized blinds for home in our project gallery. Get inspired for your next upgrade.
 
 ### About
-https://urban-shade-masters-44b04d41.zappy5.app/about
+https://example.com/about
 Meet the artisans behind honeycomb blinds for energy efficiency and bespoke window solutions. Learn why designers trust Urban Shade Masters for every project.
 
 ### Contact
-https://urban-shade-masters-44b04d41.zappy5.app/contact
+https://example.com/contact
 Ready for zebra blinds installation near me or custom motorized blinds for home? Contact Urban Shade Masters for expert advice and a seamless quote.
 
 ### Thank You | Urban Shade Masters
-https://urban-shade-masters-44b04d41.zappy5.app/thank-you
+https://example.com/thank-you
 Urban Shade Masters - Thank You | Urban Shade Masters
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://urban-shade-masters-44b04d41.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://urban-shade-masters-44b04d41.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://urban-shade-masters-44b04d41.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -51,8 +51,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://urban-shade-masters-44b04d41.zappy5.app/contact
-- Endpoint: https://urban-shade-masters-44b04d41.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -82,6 +82,6 @@ Interior Design & Window Furnishings
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://urban-shade-masters-44b04d41.zappy5.app/sitemap.xml
-- Robots: https://urban-shade-masters-44b04d41.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://urban-shade-masters-44b04d41.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
