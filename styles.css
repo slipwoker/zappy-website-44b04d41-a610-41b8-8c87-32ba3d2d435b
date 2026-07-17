@@ -8242,6 +8242,215 @@ div[id*="mic-access-tool-box"] button[class*="reset"] * {
 .nav-cta-btn { color: #FFFFFF !important; }
 /* === BUTTON TEXT OVERRIDES END === */
 
+
+.home-hero-section__scrim {
+  background: linear-gradient(135deg, rgba(17, 19, 24, 0.88) 0%, rgba(26, 29, 35, 0.78) 50%, rgba(10, 12, 16, 0.92) 100%) !important;
+}
+
+.home-hero-section__gold-line svg line,
+.home-hero-section__gold-line svg line[stroke="#C9A84C"] {
+  stroke: #60A5FA !important;
+}
+
+.home-hero-section__cta--primary {
+  background-color: var(--accent-color, var(--accent, #2563EB)) !important;
+  border-color: var(--accent-color, var(--accent, #2563EB)) !important;
+  color: var(--background-color, var(--background, var(--bg-light, #FFFFFF))) !important;
+}
+
+.home-hero-section__cta--primary:hover {
+  background-color: #1D4ED8 !important;
+  border-color: #1D4ED8 !important;
+}
+
+.home-hero-section__cta--secondary {
+  color: #60A5FA !important;
+  border-color: #60A5FA !important;
+}
+
+.home-hero-section__cta--secondary:hover {
+  background-color: rgba(37, 99, 235, 0.1) !important;
+  color: #93BBFD !important;
+  border-color: #93BBFD !important;
+}
+
+.home-signature-solutions-section__divider-wrapper svg line,
+.home-signature-solutions-section__divider-wrapper svg line[stroke="url(#cyanSweep)"] {
+  stroke: var(--accent-color, var(--accent, #2563EB)) !important;
+}
+
+.home-signature-solutions-section__divider-wrapper svg #cyanSweep stop {
+  stop-color: var(--accent-color, var(--accent, #2563EB)) !important;
+}
+
+.home-process-section__step-number {
+  color: var(--accent-color, var(--accent, #2563EB)) !important;
+  border-color: var(--accent-color, var(--accent, #2563EB)) !important;
+}
+
+.home-process-section__bridge-panel {
+  background-color: #111318 !important;
+}
+
+.home-capabilities-section__cta-accent {
+  background-color: var(--accent-color, var(--accent, #2563EB)) !important;
+}
+
+.home-capabilities-section__cta-link {
+  color: var(--accent-color, var(--accent, #2563EB)) !important;
+}
+
+.home-capabilities-section__capability-icon {
+  color: var(--accent-color, var(--accent, #2563EB)) !important;
+}
+
+.home-cta-section__accent-glow {
+  background: radial-gradient(ellipse at center, rgba(37, 99, 235, 0.25) 0%, transparent 70%) !important;
+}
+
+.home-cta-section__cta {
+  background-color: var(--accent-color, var(--accent, #2563EB)) !important;
+  border-color: var(--accent-color, var(--accent, #2563EB)) !important;
+  color: var(--background-color, var(--background, var(--bg-light, #FFFFFF))) !important;
+}
+
+.home-cta-section__cta:hover {
+  background-color: #1D4ED8 !important;
+}
+
+.nav-cta-btn {
+  background-color: var(--accent-color, var(--accent, #2563EB)) !important;
+  border-color: var(--accent-color, var(--accent, #2563EB)) !important;
+  color: var(--background-color, var(--background, var(--bg-light, #FFFFFF))) !important;
+}
+
+.nav-cta-btn:hover {
+  background-color: #1D4ED8 !important;
+}
+
+.site-footer {
+  background-color: #111318 !important;
+}
+
+.site-footer h4 {
+  color: #60A5FA !important;
+}
+
+.site-footer .footer-tagline {
+  color: #9CA3AF !important;
+}
+
+.site-footer .footer-links a:hover,
+.site-footer .footer-contact a:hover,
+.site-footer .footer-legal a:hover {
+  color: #60A5FA !important;
+}
+
+.site-footer .footer-social a:hover {
+  background-color: var(--accent-color, var(--accent, #2563EB)) !important;
+  color: var(--background-color, var(--background, var(--bg-light, #FFFFFF))) !important;
+}
+/* Batch: Apply pure professional theme across all pages: cool charcoal scrim, blue accent replacing warm golds/oranges, professional blue CTAs and icons, cool dark footer */
+/* === HERO: Replace warm golds with cool professional tones === */
+.home-hero-section__scrim {
+  background: linear-gradient(135deg, rgba(17, 19, 24, 0.88) 0%, rgba(26, 29, 35, 0.78) 50%, rgba(10, 12, 16, 0.92) 100%) !important;
+}
+.home-hero-section__gold-line svg line,
+.home-hero-section__gold-line svg line[stroke="#C9A84C"] {
+  stroke: #60A5FA !important;
+}
+
+/* === HERO CTA BUTTONS: Professional blue primary, clean outline secondary === */
+.home-hero-section__cta--primary {
+  background-color: #2563EB !important;
+  border-color: #2563EB !important;
+  color: #FFFFFF !important;
+}
+.home-hero-section__cta--primary:hover {
+  background-color: #1D4ED8 !important;
+  border-color: #1D4ED8 !important;
+}
+.home-hero-section__cta--secondary {
+  color: #60A5FA !important;
+  border-color: #60A5FA !important;
+}
+.home-hero-section__cta--secondary:hover {
+  background-color: rgba(37, 99, 235, 0.1) !important;
+  color: #93BBFD !important;
+  border-color: #93BBFD !important;
+}
+
+/* === SOLUTIONS SECTION: Professional blue accents === */
+.home-signature-solutions-section__divider-wrapper svg line,
+.home-signature-solutions-section__divider-wrapper svg line[stroke="url(#cyanSweep)"] {
+  stroke: #2563EB !important;
+}
+.home-signature-solutions-section__divider-wrapper svg #cyanSweep stop {
+  stop-color: #2563EB !important;
+}
+
+/* === PROCESS SECTION: Cool professional step numbers === */
+.home-process-section__step-number {
+  color: #2563EB !important;
+  border-color: #2563EB !important;
+}
+.home-process-section__bridge-panel {
+  background-color: #111318 !important;
+}
+
+/* === CAPABILITIES: Blue accent strip, CTA links, icons === */
+.home-capabilities-section__cta-accent {
+  background-color: #2563EB !important;
+}
+.home-capabilities-section__cta-link {
+  color: #2563EB !important;
+}
+.home-capabilities-section__capability-icon {
+  color: #2563EB !important;
+}
+
+/* === CTA SECTION: Blue accent glow, blue button === */
+.home-cta-section__accent-glow {
+  background: radial-gradient(ellipse at center, rgba(37, 99, 235, 0.25) 0%, transparent 70%) !important;
+}
+.home-cta-section__cta {
+  background-color: #2563EB !important;
+  border-color: #2563EB !important;
+  color: #FFFFFF !important;
+}
+.home-cta-section__cta:hover {
+  background-color: #1D4ED8 !important;
+}
+
+/* === NAVBAR CTA: Professional blue === */
+.nav-cta-btn {
+  background-color: #2563EB !important;
+  border-color: #2563EB !important;
+  color: #FFFFFF !important;
+}
+.nav-cta-btn:hover {
+  background-color: #1D4ED8 !important;
+}
+
+/* === FOOTER: Cool dark background, blue accent headings === */
+.site-footer {
+  background-color: #111318 !important;
+}
+.site-footer h4 {
+  color: #60A5FA !important;
+}
+.site-footer .footer-tagline {
+  color: #9CA3AF !important;
+}
+.site-footer .footer-links a:hover,
+.site-footer .footer-contact a:hover,
+.site-footer .footer-legal a:hover {
+  color: #60A5FA !important;
+}
+.site-footer .footer-social a:hover {
+  background-color: #2563EB !important;
+  color: #FFFFFF !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
