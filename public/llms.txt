@@ -1,0 +1,87 @@
+# Urban Shade Masters — Generative Engine Optimization Map
+
+> Urban Shade Masters is a premium window furnishing brand that blends sophisticated craftsmanship with modern innovation to deliver customized blind solutions for both residential and commercial spaces. The brand exudes elegance, precision, and a customer-first philosophy, offering a diverse product range from classic wooden blinds to cutting-edge smart motorized systems. Their identity is built around transforming interiors with functional beauty — enhancing light control, privacy, energy efficiency, and aesthetic appeal. They position themselves as a trusted end-to-end partner, from initial consultation to professional installation, serving a wide spectrum of clients including luxury homeowners, architects, hotels, and corporate offices.
+
+---
+
+## Pages
+
+### Home
+https://urban-shade-masters-44b04d41.zappy5.app
+Discover custom motorized blinds for home that blend elegance with smart innovation. Transform your space with Urban Shade Masters&#39; premium window furnishings today.
+
+### Solutions
+https://urban-shade-masters-44b04d41.zappy5.app/solutions
+Explore zebra blinds installation near me, honeycomb blinds for energy efficiency, and commercial window blinds for offices and hotels. Design your ideal interior now.
+
+### Projects
+https://urban-shade-masters-44b04d41.zappy5.app/projects
+Browse luxury wooden blinds for interior designers and custom motorized blinds for home in our project gallery. Get inspired for your next upgrade.
+
+### About
+https://urban-shade-masters-44b04d41.zappy5.app/about
+Meet the artisans behind honeycomb blinds for energy efficiency and bespoke window solutions. Learn why designers trust Urban Shade Masters for every project.
+
+### Contact
+https://urban-shade-masters-44b04d41.zappy5.app/contact
+Ready for zebra blinds installation near me or custom motorized blinds for home? Contact Urban Shade Masters for expert advice and a seamless quote.
+
+### Thank You | Urban Shade Masters
+https://urban-shade-masters-44b04d41.zappy5.app/thank-you
+Urban Shade Masters - Thank You | Urban Shade Masters
+
+## Legal & Policy
+
+### Privacy Policy
+https://urban-shade-masters-44b04d41.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://urban-shade-masters-44b04d41.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://urban-shade-masters-44b04d41.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://urban-shade-masters-44b04d41.zappy5.app/contact
+- Endpoint: https://urban-shade-masters-44b04d41.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Urban Shade Masters
+Urban Shade Masters is a premium window furnishing brand that blends sophisticated craftsmanship with modern innovation to deliver customized blind solutions for both residential and commercial spaces. The brand exudes elegance, precision, and a customer-first philosophy, offering a diverse product range from classic wooden blinds to cutting-edge smart motorized systems. Their identity is built around transforming interiors with functional beauty — enhancing light control, privacy, energy efficiency, and aesthetic appeal. They position themselves as a trusted end-to-end partner, from initial consultation to professional installation, serving a wide spectrum of clients including luxury homeowners, architects, hotels, and corporate offices.
+
+## Target Audience
+- Homeowners, interior designers, architects, builders, contractors, corporate offices, hotels, hospitals, educational institutions, retail stores, and hospitality businesses
+- Luxury Homeowners
+- Interior Designers
+- Corporate Office Managers
+
+## Industry
+Interior Design & Window Furnishings
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://urban-shade-masters-44b04d41.zappy5.app/sitemap.xml
+- Robots: https://urban-shade-masters-44b04d41.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://urban-shade-masters-44b04d41.zappy5.app/llms-full.txt
